@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shravni ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    background-size:400% 400%;
+    animation:bgMove 15s ease infinite;
+    overflow-x:hidden;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    width:90%;
+    max-width:850px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(18px);
+    border-radius:30px;
+    padding:45px;
+    text-align:center;
+    color:white;
+    box-shadow:0 10px 50px rgba(0,0,0,.2);
+}
+
+h1{
+    font-family:'Dancing Script',cursive;
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    font-size:1.1rem;
+    opacity:.95;
+    margin-bottom:35px;
+}
+
+button{
+    border:none;
+    outline:none;
+    background:white;
+    color:#ff4f81;
+    padding:15px 35px;
+    border-radius:50px;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.letter{
+    margin-top:35px;
+    display:none;
+    text-align:left;
+    animation:fadeIn 1.2s ease;
+}
+
+.letter p{
+    margin-bottom:18px;
+    line-height:1.9;
+    font-size:1.05rem;
+}
+
+.final{
+    text-align:center;
+    font-size:1.5rem;
+    margin-top:25px;
+    font-weight:600;
+}
+
+.signature{
+    text-align:right;
+    margin-top:20px;
+    font-style:italic;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.heart{
+    position:fixed;
+    color:white;
+    pointer-events:none;
+    animation:floatUp linear forwards;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-100vh);
+        opacity:0;
+    }
+}
+
+.music-note{
+    position:fixed;
+    right:15px;
+    bottom:15px;
+    color:white;
+    font-size:14px;
+    opacity:.8;
+}
+
+@media(max-width:768px){
+
+h1{
+    font-size:2.8rem;
+}
+
+.card{
+    padding:25px;
+}
+
+.letter p{
+    font-size:.98rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="hero">
+
+    <div class="card">
+
+        <h1>Happy Birthday Shravni ❤️🎂</h1>
+
+        <p class="subtitle">
+            A small surprise made specially for you ✨
+        </p>
+
+        <button onclick="openLetter()">
+            Open Your Birthday Letter ❤️
+        </button>
+
+        <div class="letter" id="letter">
+
+            <p>
+                Pata hai, almost poora ek saal ho gaya hai hume ek dusre ko jaante hue.
+                Aur sach bolu toh jitni problems shayad pure ek saal mein nahi aani chahiye thi,
+                utni pichhle 9 months mein aa gayi. 
+            </p>
+
+            <p>
+                Lekin ek cheez jo maine hamesha notice kari hai,
+                har single time jab bhi kuch galat hua,
+                tune hi step forward liya.
+                Tune hi baat kari,
+                tune hi cheezein samjhi,
+                aur tune hi hum dono ke beech sab kuch theek karne ki koshish kari.
+            </p>
+
+            <p>
+                Uske liye genuinely thank you. ❤️
+            </p>
+
+            <p>
+                I know abhi tu paas nahi hai,
+                aur mai tujhe pareshan nahi kr paa rha bore ho rha bohot
+                lekin bas tu humesha khush rahe,
+                safe rahe,
+                aur meri life mein aise hi bani rahe.
+            </p>
+
+            <p>
+                Aur haan...
+                teri bakbak na sunu na toh sach mein din nahi katta. 
+            </p>
+
+            <p>
+                Toh jaldi se wapas aa ja,
+                fir properly celebrate karenge,
+                cake(truffle wala) thussenge,
+                pure barish celebrate karenge
+               
+            </p>
+
+            <p>
+                Khush reh,
+                pareshan karti reh,
+                humehsa dimaag khati reh,
+                aur kabhi mat badalna.
+            </p>
+
+            <div class="final">
+                Happy Birthdayyy Once Again ❤️🎂
+                <br>
+                Mera Bhondu Baccha ✨
+            </div>
+
+            
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="music-note">
+✨ Made with love
+</div>
+
+<script>
+
+function openLetter(){
+    document.getElementById("letter").style.display="block";
+}
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+    heart.innerHTML=["❤️","💖","💕","✨"][Math.floor(Math.random()*4)];
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.bottom="-20px";
+
+    heart.style.fontSize=(15+Math.random()*25)+"px";
+
+    heart.style.animationDuration=(4+Math.random()*4)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
